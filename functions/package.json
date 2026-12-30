@@ -1,0 +1,20 @@
+{
+  "name": "whatsapp-restaurant-bot",
+  "version": "1.0.0",
+  "description": "Production-grade WhatsApp ordering bot for restaurants using Meta Cloud API and Firebase",
+  "engines": {
+    "node": "22"
+  },
+  "main": "index.js",
+"scripts": {
+  "start": "node server.js"
+},
+  "dependencies": {
+    "axios": "^1.14.0",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "firebase-admin": "^13.7.0",
+    "firebase-functions": "^7.2.3",
+    "nodemailer": "^8.0.4"
+  }
+}
